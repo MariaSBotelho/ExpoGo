@@ -1,0 +1,14 @@
+[
+  {
+    "marca":"Kia",
+    "modelo":"Cerato", 
+    "ano": "2010", 
+    "valor": "R$60.000,00"
+  },
+  {
+    "marca":"Ford", 
+    "modelo":"Ka", 
+    "ano":"2011", 
+    "valor":"R$16.000,00"
+  }
+]
